@@ -1,0 +1,1 @@
+ALTER TABLE "headline" RENAME COLUMN "headline" TO "head";

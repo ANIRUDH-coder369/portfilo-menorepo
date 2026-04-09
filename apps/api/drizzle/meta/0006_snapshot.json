@@ -1,0 +1,435 @@
+{
+  "id": "1168f815-bbfb-4603-ba80-7ebc916197f2",
+  "prevId": "2ce31192-4200-4c1f-8c75-011c3ca1e73e",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.admin": {
+      "name": "admin",
+      "schema": "",
+      "columns": {
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "password": {
+          "name": "password",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "mobile": {
+          "name": "mobile",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "admin_name_unique": {
+          "name": "admin_name_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "name"
+          ]
+        },
+        "admin_mobile_unique": {
+          "name": "admin_mobile_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "mobile"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.about": {
+      "name": "about",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "bio": {
+          "name": "bio",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "education": {
+          "name": "education",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "dateofBirth": {
+          "name": "dateofBirth",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "location": {
+          "name": "location",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "phone": {
+          "name": "phone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "language": {
+          "name": "language",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.auth": {
+      "name": "auth",
+      "schema": "",
+      "columns": {
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "phone": {
+          "name": "phone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "location": {
+          "name": "location",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "link01": {
+          "name": "link01",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "link02": {
+          "name": "link02",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "auth_location_unique": {
+          "name": "auth_location_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "location"
+          ]
+        },
+        "auth_link01_unique": {
+          "name": "auth_link01_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "link01"
+          ]
+        },
+        "auth_link02_unique": {
+          "name": "auth_link02_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "link02"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.infromation": {
+      "name": "infromation",
+      "schema": "",
+      "columns": {
+        "text": {
+          "name": "text",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "yearExperience": {
+          "name": "yearExperience",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "projectComplete": {
+          "name": "projectComplete",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "technologies": {
+          "name": "technologies",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "happyClient": {
+          "name": "happyClient",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "infromation_projectComplete_unique": {
+          "name": "infromation_projectComplete_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "projectComplete"
+          ]
+        },
+        "infromation_technologies_unique": {
+          "name": "infromation_technologies_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "technologies"
+          ]
+        },
+        "infromation_happyClient_unique": {
+          "name": "infromation_happyClient_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "happyClient"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.input": {
+      "name": "input",
+      "schema": "",
+      "columns": {
+        "input01": {
+          "name": "input01",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "text01": {
+          "name": "text01",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "input02": {
+          "name": "input02",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "text02": {
+          "name": "text02",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "input03": {
+          "name": "input03",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "text03": {
+          "name": "text03",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "input_input02_unique": {
+          "name": "input_input02_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "input02"
+          ]
+        },
+        "input_text02_unique": {
+          "name": "input_text02_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "text02"
+          ]
+        },
+        "input_input03_unique": {
+          "name": "input_input03_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "input03"
+          ]
+        },
+        "input_text03_unique": {
+          "name": "input_text03_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "text03"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.headline": {
+      "name": "headline",
+      "schema": "",
+      "columns": {
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "headline": {
+          "name": "headline",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "input01": {
+          "name": "input01",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "input02": {
+          "name": "input02",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "input03": {
+          "name": "input03",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "headline_input01_unique": {
+          "name": "headline_input01_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "input01"
+          ]
+        },
+        "headline_input02_unique": {
+          "name": "headline_input02_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "input02"
+          ]
+        },
+        "headline_input03_unique": {
+          "name": "headline_input03_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "input03"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}
